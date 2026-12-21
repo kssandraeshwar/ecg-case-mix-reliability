@@ -30,9 +30,8 @@ The unexplained remainder is reported as a residual. The study also evaluates la
 - **Conformal:** Mondrian (label × class) split conformal prediction, α = 0.10; a record is accepted only when all three labels receive singleton sets.
 - **Statistics:** 200 bootstrap resamples (patient-clustered on PTB-XL; record-level on targets).
 
-## Repository contents
-
-```
+Repository contents
+''
 ecg_case_mix_reliability.ipynb   full analysis notebook (download, preprocessing, training, evaluation, figures)
 results/
   tables/
@@ -50,16 +49,15 @@ results/
     split_manifest.csv                     PTB-XL record-to-partition assignment
   figures/                                 F3–F8 (PDF and PNG)
 manuscript_figures/
-  fig1_workflow.pdf                        study workflow (Fig. 1)
-```
-
+  fig1_workflow.pdf                        study workflow
+  ''
 ## Reproducing the results
 
-1. Open `ecg_case_mix_reliability.ipynb` in Kaggle or Google Colab with a GPU.
+1. Open `ecg-case-mix-reliability-ipynb.ipynb` in Kaggle or Google Colab with a GPU.
 2. Set `SMOKE_TEST = False` in the configuration cell.
 3. Run all cells. The notebook downloads PTB-XL and the Challenge 2021 cohorts from PhysioNet, trains the ensemble, and writes every table and figure to `outputs/`.
 
-A full run takes about 5 hours on a single Kaggle GPU. The global seed is 2026; GPU non-determinism can change results in the third decimal place.
+A full run takes about 6 hours on a single Kaggle GPU. The global seed is 2026; GPU non-determinism can change results in the third decimal place.
 
 ## Data
 
