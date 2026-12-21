@@ -30,27 +30,25 @@ The unexplained remainder is reported as a residual. The study also evaluates la
 - **Conformal:** Mondrian (label × class) split conformal prediction, α = 0.10; a record is accepted only when all three labels receive singleton sets.
 - **Statistics:** 200 bootstrap resamples (patient-clustered on PTB-XL; record-level on targets).
 
-Repository contents
-''
-ecg_case_mix_reliability.ipynb   full analysis notebook (download, preprocessing, training, evaluation, figures)
-results/
-  tables/
-    T2_T3_main_metrics.csv                 discrimination, calibration, coverage, selective risk (est, 95% CI)
-    T5_baselines.csv                       AURC/AUGRC, single-model and Bonferroni baselines
-    T5b_frozen_threshold_baselines.csv     policies frozen on PTB-XL at matched acceptance
-    T6_shapley_attribution.csv             three-factor (P, A, L) attribution
-    T6b_shapley_attribution_4players.csv   four-factor (P, A, L, D) attribution
-    T7_label_free_repair.csv               BBSE / EM prior repair
-    T8_label_audit.csv                     labelled-audit simulation (n = 25–800, 50 repetitions)
-    T9_sensitivity_strict_mapping.csv      strict-crosswalk sensitivity analysis
-    T10_ptbxl_cell_coverage_check.csv      in-distribution per-cell coverage check
-    T11_label_diagnostics.csv              sinus-rhythm and rate-only code frequencies
-    run_record.json                        configuration, temperatures, quantiles, software versions
-    split_manifest.csv                     PTB-XL record-to-partition assignment
-  figures/                                 F3–F8 (PDF and PNG)
-manuscript_figures/
-  fig1_workflow.pdf                        study workflow
-  ''
+## Repository contents
+
+| File or folder | Contents |
+|---|---|
+| `ecg-case-mix-reliability-ipynb.ipynb` | Full analysis notebook: download, preprocessing, training, evaluation, figures |
+| `fig1_workflow_ieeejbhi.pdf` | Study workflow (Fig. 1) |
+| `results/T2_T3_main_metrics.csv` | Discrimination, calibration, coverage, selective risk (estimate, 95% CI) |
+| `results/T5_baselines.csv` | AURC/AUGRC, single-model and Bonferroni baselines |
+| `results/T5b_frozen_threshold_baselines.csv` | Policies frozen on PTB-XL at matched acceptance |
+| `results/T6_shapley_attribution.csv` | Three-factor (P, A, L) attribution |
+| `results/T6b_shapley_attribution_4players.csv` | Four-factor (P, A, L, D) attribution |
+| `results/T7_label_free_repair.csv` | BBSE / EM prior repair |
+| `results/T8_label_audit.csv` | Labelled-audit simulation (n = 25–800, 50 repetitions) |
+| `results/T9_sensitivity_strict_mapping.csv` | Strict-crosswalk sensitivity analysis |
+| `results/T10_ptbxl_cell_coverage_check.csv` | In-distribution per-cell coverage check |
+| `results/T11_label_diagnostics.csv` | Sinus-rhythm and rate-only code frequencies |
+| `results/run_record.json` | Configuration, temperatures, quantiles, software versions |
+| `results/split_manifest.csv` | PTB-XL record-to-partition assignment |
+| `results/figures/` | Figures F3–F8 (PDF and PNG) |
 ## Reproducing the results
 
 1. Open `ecg-case-mix-reliability-ipynb.ipynb` in Kaggle or Google Colab with a GPU.
